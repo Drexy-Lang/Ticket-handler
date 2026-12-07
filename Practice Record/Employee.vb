@@ -26,22 +26,23 @@
             _username = value
         End Set
     End Property
-    Private _hireDate As String
-    Public Property HireDate() As String
+    Private _hireDate As DateTime
+    Public Property HireDate() As DateTime
         Get
             Return _hireDate
         End Get
-        Set(ByVal value As String)
+        Set(ByVal value As DateTime)
             _hireDate = value
         End Set
     End Property
+
     Public Sub New()
         Me.Department = ""
         Me.FullName = ""
         Me.Username = ""
-        Me.HireDate = ""
+        Me.HireDate = DateTime.MinValue
     End Sub
-    Public Sub New(theDepartment As String, theFullName As String, theUsername As String, theHireDate As String)
+    Public Sub New(theDepartment As String, theFullName As String, theUsername As String, theHireDate As DateTime)
         Me.Department = theDepartment
         Me.FullName = theFullName
         Me.Username = theUsername
@@ -56,6 +57,6 @@
     End Function
 
     Public Overrides Function ToString() As String
-        Return Username & "," & Department & "," & FullName & "," & HireDate
+        Return $"Full Name: {FullName}, Department: {Department}, Username: {Username}, Hire Date: {HireDate}"
     End Function
 End Class

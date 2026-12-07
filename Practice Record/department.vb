@@ -17,6 +17,16 @@
             _departmentName = value
         End Set
     End Property
+
+    Private _employees As New List(Of Employee)
+    Public Property Employees() As List(Of Employee)
+        Get
+            Return _employees
+        End Get
+        Set(ByVal value As List(Of Employee))
+            _employees = value
+        End Set
+    End Property
     Public Sub New()
         Me.DepartmentId = ""
         Me.DepartmentName = ""
