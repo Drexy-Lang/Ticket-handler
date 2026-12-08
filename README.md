@@ -1,1 +1,2 @@
-Ticket handler application used to help employees create tickets and send the tickets to the necessary technicians whilst alerting employees of the proceedings of their tickets
+An application that allows employees to create tickets and also track the progress of their tickets.
+The application will handle which tickets are sent out to which technicians depending on their specialization and availability.
