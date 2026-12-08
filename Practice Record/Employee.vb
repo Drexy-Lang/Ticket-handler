@@ -1,11 +1,11 @@
 ﻿Public Class Employee
-    Private _department As String
-    Public Property Department() As String
+    Private _departmentId As department
+    Public Property DepartmentId() As department
         Get
-            Return _department
+            Return _departmentId
         End Get
-        Set(ByVal value As String)
-            _department = value
+        Set(ByVal value As department)
+            _departmentId = value
         End Set
     End Property
     Private _fullName As String
@@ -26,37 +26,37 @@
             _username = value
         End Set
     End Property
-    Private _hireDate As DateTime
-    Public Property HireDate() As DateTime
+    Private _hireDate As Date
+    Public Property HireDate() As Date
         Get
             Return _hireDate
         End Get
-        Set(ByVal value As DateTime)
+        Set(ByVal value As Date)
             _hireDate = value
         End Set
     End Property
 
     Public Sub New()
-        Me.Department = ""
+        Me.DepartmentId = Nothing
         Me.FullName = ""
         Me.Username = ""
-        Me.HireDate = DateTime.MinValue
+        Me.HireDate = Date.MinValue
     End Sub
-    Public Sub New(theDepartment As String, theFullName As String, theUsername As String, theHireDate As DateTime)
-        Me.Department = theDepartment
+    Public Sub New(theDepartmentId As department, theFullName As String, theUsername As String, theHireDate As Date)
+        Me.DepartmentId = theDepartmentId
         Me.FullName = theFullName
         Me.Username = theUsername
         Me.HireDate = theHireDate
     End Sub
 
-    Public Function nameFunc(name) As String
-        Dim theUsername As String
+    Public Function nameFunc(theUsername As String) As String
+        'Dim theUsername As String
         Dim randGen As New Random
-        theUsername = Department.Substring(0, 2) + randGen.Next(1, 1000).ToString("D3")
+        theUsername = DepartmentId.ToString().Substring(0, 2) + randGen.Next(1, 1000).ToString("D3")
         Return theUsername
     End Function
 
     Public Overrides Function ToString() As String
-        Return $"Full Name: {FullName}, Department: {Department}, Username: {Username}, Hire Date: {HireDate}"
+        Return $"Full Name: {FullName}, Department ID: {DepartmentId}, Username: {Username}, Hire Date: {HireDate}"
     End Function
 End Class
