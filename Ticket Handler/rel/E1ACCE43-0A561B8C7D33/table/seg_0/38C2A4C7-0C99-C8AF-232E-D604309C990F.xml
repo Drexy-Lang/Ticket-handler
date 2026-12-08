@@ -1,0 +1,50 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="38C2A4C7-0C99-C8AF-232E-D604309C990F" name="Department">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:51:04 UTC</createdTime>
+<generatorID>D81D2A4F-1515-897F-BADE-75AD16AD4DB6</generatorID>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="DepartmentId" id="34F42406-83AC-F855-DAF0-5CCFD65FF263">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:51:04 UTC</createdTime>
+<generatorID>14887FF9-A15D-DC58-C05D-5D643A15A4F0</generatorID>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DepartmentName" id="738E3161-757C-CA21-44C9-53757514A2B4">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:51:04 UTC</createdTime>
+<generatorID>742B51FC-336C-66B5-0412-620666B84CD7</generatorID>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60</dataTypeSize>
+<ownDataTypeParameters>60,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="505FB54E-732A-3F0B-2314-77FF6637131C" name="Department_PK">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:51:04 UTC</createdTime>
+<generatorID>2E6371B1-4DF6-66D7-9A7E-2160132A86A1</generatorID>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="34F42406-83AC-F855-DAF0-5CCFD65FF263"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

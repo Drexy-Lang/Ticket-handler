@@ -1,0 +1,126 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3554BE4E-E086-8BA1-8606-9F4B040376CA" name="Tickets">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:51:04 UTC</createdTime>
+<generatorID>0A23FD21-471E-7074-7800-FB7FCAA7D20C</generatorID>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="TicketId" id="47203642-7F72-8D9C-0D60-708A07571795">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:51:04 UTC</createdTime>
+<generatorID>C9BBA399-8627-22D9-D678-826D7CB865B1</generatorID>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Description" id="3A3AA2F7-548C-7D65-DB42-650B0C92AA05">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:51:04 UTC</createdTime>
+<generatorID>22474650-4B0A-1553-F597-3303312E6F59</generatorID>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Status" id="9988FF60-C8B5-E194-B058-B3611E099006">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:51:04 UTC</createdTime>
+<generatorID>17773A98-52A3-7969-AFAA-68D848A6DDC3</generatorID>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Created" id="8F4DF117-CC1B-9D5E-71E8-3F92BF2B0E6D">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:51:04 UTC</createdTime>
+<generatorID>F27EC990-F4D7-8BD5-8E8B-0F3BE31E2F49</generatorID>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CreatedBy" id="D2A592D0-931E-0F06-C4BE-9110F3FB8A45">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:51:04 UTC</createdTime>
+<generatorID>7A3A64EC-0BFC-3E4F-296D-EAA21EA93CFE</generatorID>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A064E3E0-0EDF-8AFE-F0D8-EC04EFF8A313" referredColumn="8C161D21-D078-3550-9687-B3ADDF12E67D"/>
+</associations>
+</Column>
+<Column name="AssignedTo" id="6C465813-286E-0D53-FFA2-2116A28BEBD5">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 02:06:23 UTC</createdTime>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="86E4771C-4D09-7547-0CCF-3239DECFB040" referredColumn="158C047F-51E2-C681-7F86-DDA19975F6D4"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="432E965B-1E11-9D0D-3B83-209D5A027E8B" name="Tickets_PK">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:51:04 UTC</createdTime>
+<generatorID>9FFC6C3F-EC8D-193C-4865-9E8966247CC5</generatorID>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="47203642-7F72-8D9C-0D60-708A07571795"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C3D59965-CE6D-3B01-0E41-A2A8989B0082" name="Tickets_Employee_FK">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:51:05 UTC</createdTime>
+<generatorID>89F71F0B-0ACF-BD77-A90A-29643926E1FA</generatorID>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D2A592D0-931E-0F06-C4BE-9110F3FB8A45"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="36954585-66C0-41BC-0B35-4B0D78C794FB" name="Tickets_Technician_FK">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 02:06:23 UTC</createdTime>
+<generatorID>A838D8B7-0579-38DD-6CA1-9F754466AFE2</generatorID>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6C465813-286E-0D53-FFA2-2116A28BEBD5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

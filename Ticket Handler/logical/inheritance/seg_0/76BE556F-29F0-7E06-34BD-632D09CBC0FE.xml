@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.InheritanceRelation" name="Hierarchy_1" directorySegmentName="seg_0" id="76BE556F-29F0-7E06-34BD-632D09CBC0FE">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:41:22 UTC</createdTime>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<engineerTo>
+<item key="E1ACCE43-4359-42CD-4BAD-0A561B8C7D33" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<nameOnSource>Super Type</nameOnSource>
+<nameOnTarget>Sub Type</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceEntity>2902C3FD-BCF9-9EA9-19C6-A028858B7329</sourceEntity>
+<targetEntity>30AF7A3B-0B55-4481-99B6-8437B52DACB2</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
