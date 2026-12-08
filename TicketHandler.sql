@@ -41,3 +41,72 @@ references Employees(Username)
 add constraint fk_assignedTo foreign key (assignedTo)
 references Technician(technicianid);
 
+Insert into department
+values(
+    'D001',
+    'IT Support'
+);
+Insert into department
+values(
+    'D002',
+    'Customer Service'
+);
+Insert into department
+values(
+    'D003',
+    'Human Resources'
+);
+
+insert into Employees
+values(
+    'E001',
+    'John Doe',
+    to_date('2020-01-15', 'YYYY-MM-DD'),
+    'john.doe@example.com',
+    'D001'
+);
+
+insert into Employees
+values(
+    'E002',
+    'Jane Smith',
+    to_date('2019-03-22', 'YYYY-MM-DD'),
+    'jane.smith@example.com',
+    'D002'
+);
+
+insert into Employees
+values(
+    'E003',
+    'Alice Johnson',
+    to_date('2021-07-10', 'YYYY-MM-DD'),
+    'alice.johnson@example.com',
+    'D003'
+);
+
+insert into Technician
+values(
+    'E001',
+    'Network Specialist'
+);
+
+insert into Ticket
+values(
+    'T001',
+    'Cannot connect to VPN',
+    'User is unable to connect to the company VPN from home.',
+    'Open',
+    'High',
+    to_date('2024-06-01', 'YYYY-MM-DD'),
+    null,
+    'E002',
+    'E001'
+);
+
+select * from department;
+select * from Employees;
+select * from Technician;
+select * from Ticket;
+
+select * from employees e
+left join technician t on e.username = t.technicianid;
