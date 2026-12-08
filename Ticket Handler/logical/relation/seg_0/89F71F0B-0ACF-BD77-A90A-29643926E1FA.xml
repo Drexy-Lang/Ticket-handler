@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_2" directorySegmentName="seg_0" id="89F71F0B-0ACF-BD77-A90A-29643926E1FA">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:46:00 UTC</createdTime>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<engineerTo>
+<item key="E1ACCE43-4359-42CD-4BAD-0A561B8C7D33" value="true"/>
+</engineerTo>
+<sourcePk>A838D8B7-0579-38DD-6CA1-9F754466AFE2</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>2902C3FD-BCF9-9EA9-19C6-A028858B7329</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>0A23FD21-471E-7074-7800-FB7FCAA7D20C</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

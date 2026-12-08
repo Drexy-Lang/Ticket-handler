@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2902C3FD-BCF9-9EA9-19C6-A028858B7329" name="Employee">
+<createdBy>user</createdBy>
+<createdTime>2026-12-07 16:37:20 UTC</createdTime>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<engineerTo>
+<item key="E1ACCE43-4359-42CD-4BAD-0A561B8C7D33" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Username" id="6FADF437-8C50-3CBF-FD3B-B0830D396998">
+<createdBy>user</createdBy>
+<createdTime>2026-12-07 16:37:32 UTC</createdTime>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<engineerTo>
+<item key="E1ACCE43-4359-42CD-4BAD-0A561B8C7D33" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="FullName" id="C16C993D-9D61-20A6-C307-C2532E5FE3C7">
+<createdBy>user</createdBy>
+<createdTime>2026-12-07 16:37:51 UTC</createdTime>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<engineerTo>
+<item key="E1ACCE43-4359-42CD-4BAD-0A561B8C7D33" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60</dataTypeSize>
+<ownDataTypeParameters>60,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Email" id="8CD193FA-47E6-EFCD-E1CC-352EA964D85A">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:31:26 UTC</createdTime>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<engineerTo>
+<item key="E1ACCE43-4359-42CD-4BAD-0A561B8C7D33" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>90</dataTypeSize>
+<ownDataTypeParameters>90,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="HireDate" id="C15E3126-3987-AD6D-A11B-16D813F9E44A">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:32:17 UTC</createdTime>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<engineerTo>
+<item key="E1ACCE43-4359-42CD-4BAD-0A561B8C7D33" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DepartmentId" id="880FCC50-CD27-A2F5-E133-68FE6C8822AA">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:34:20 UTC</createdTime>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<engineerTo>
+<item key="E1ACCE43-4359-42CD-4BAD-0A561B8C7D33" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DepartmentId1" id="DF1A3708-C1FF-2697-2027-11B211E5EFC7">
+<createdBy>user</createdBy>
+<createdTime>2026-12-08 01:45:20 UTC</createdTime>
+<generatorID>3F40C582-21E1-F046-A359-53CB222DB719</generatorID>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<engineerTo>
+<item key="E1ACCE43-4359-42CD-4BAD-0A561B8C7D33" value="true"/>
+</engineerTo>
+<referedAttribute>14887FF9-A15D-DC58-C05D-5D643A15A4F0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A838D8B7-0579-38DD-6CA1-9F754466AFE2" name="Employee PK">
+<createdBy>user</createdBy>
+<createdTime>2026-12-07 16:37:44 UTC</createdTime>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<engineerTo>
+<item key="E1ACCE43-4359-42CD-4BAD-0A561B8C7D33" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6FADF437-8C50-3CBF-FD3B-B0830D396998</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="429863BB-344D-B9B5-3DF5-0DBA8AF7A05E" mainViewID="F1A13BE5-0461-BBB8-1EB7-3B9A64B1606E">
+<createdBy>user</createdBy>
+<createdTime>2026-12-07 16:24:37 UTC</createdTime>
+<ownerDesignName>Ticket Handler</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>
