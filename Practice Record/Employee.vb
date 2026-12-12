@@ -1,4 +1,4 @@
-﻿Public Class Employee
+﻿Public MustInherit Class Employee
     Private _departmentId As department
     Public Property DepartmentId() As department
         Get
@@ -48,13 +48,6 @@
         Me.Username = theUsername
         Me.HireDate = theHireDate
     End Sub
-
-    Public Function nameFunc(theUsername As String) As String
-        'Dim theUsername As String
-        Dim randGen As New Random
-        theUsername = DepartmentId.ToString().Substring(0, 2) + randGen.Next(1, 1000).ToString("D3")
-        Return theUsername
-    End Function
 
     Public Overrides Function ToString() As String
         Return $"Full Name: {FullName}, Department ID: {DepartmentId}, Username: {Username}, Hire Date: {HireDate}"

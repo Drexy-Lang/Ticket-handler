@@ -36,6 +36,9 @@
         Me.DepartmentName = theDepartmentName
     End Sub
 
+    Public Sub AddEmployee(employee As Employee)
+        _employees.Add(employee)
+    End Sub
     Public Overrides Function ToString() As String
         Return DepartmentId & "," & DepartmentName
     End Function
